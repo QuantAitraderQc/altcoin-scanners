@@ -1,0 +1,36 @@
+# Bases de données
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+/tmp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+ENV/
+
+# Éditeurs
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Fichiers de configuration sensibles
+*.key
+*.pem
+config.json
+secrets/
+
+# Fichiers temporaires
+*_error.log
+*.bak
+*.save
